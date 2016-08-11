@@ -1,1 +1,1 @@
-Welcome to the ruby-photo-self-ke wiki!
+# Contribution Guide for Ruby Photo Shelf Kenya
